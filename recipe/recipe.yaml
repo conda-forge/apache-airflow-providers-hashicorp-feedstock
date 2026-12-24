@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-hashicorp
-  version: "4.8.5"
+  version: "4.8.6"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_hashicorp-${{ version }}.tar.gz
-  sha256: cd4ec92e52fe77287795d29d6015c07e75eca28b93229acb73f8a9273664761a
+  sha256: 035a691d230e2aa42c4f5244b904fb7e05a78f17841b6943fbbc402b87f0e505
 
 build:
   noarch: python
